@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024">
+  <rect width="1536" height="1024" fill="#f7f7f5"/>
+  <g fill="none" stroke="#111" stroke-width="2">
+    <rect x="8" y="8" width="1520" height="1008"/>
+    <path d="M8 62h1520M368 62v276M648 62v276M952 62v276M1212 62v276M8 338h1520M8 558h332M1128 338v367M8 705h1520M258 705v256M492 705v256M720 705v256M958 705v256M1192 705v256"/>
+    <path d="M304 570l74-100h408l82 76h346l54 72-54 48H366l-84-34z"/>
+    <path d="M470 470l70-72h216l72 148M520 470v78M746 470l-4 78M866 547h324M356 610h870"/>
+    <circle cx="493" cy="662" r="62"/><circle cx="1078" cy="662" r="62"/><circle cx="493" cy="662" r="25"/><circle cx="1078" cy="662" r="25"/>
+    <rect x="880" y="492" width="278" height="58"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#111" font-weight="700">
+    <text x="18" y="36" font-size="26">FORD F-150 ECOBOOST 4X4 - COMPLETE VEHICLE SCHEMATIC</text>
+    <text x="22" y="86" font-size="16">A ENGINE ASSEMBLY</text><text x="382" y="86" font-size="16">B FUEL SYSTEM</text><text x="662" y="86" font-size="16">C INTAKE &amp; EXHAUST</text><text x="966" y="86" font-size="16">D 10-SPEED TRANSMISSION</text><text x="1226" y="86" font-size="16">E FRONT SUSPENSION</text>
+    <text x="22" y="362" font-size="16">F COOLING SYSTEM</text><text x="22" y="586" font-size="16">G FRONT BRAKE</text><text x="1142" y="362" font-size="16">H REAR AXLE</text><text x="1142" y="586" font-size="16">I REAR BRAKE</text>
+    <text x="22" y="732" font-size="16">J STEERING</text><text x="272" y="732" font-size="16">K ELECTRICAL</text><text x="506" y="732" font-size="16">L HVAC</text><text x="734" y="732" font-size="16">M AIRBAG</text><text x="972" y="732" font-size="16">N FUEL &amp; BRAKE LINES</text><text x="1206" y="732" font-size="16">O BODY &amp; EXTERIOR</text>
+    <text x="662" y="991" font-size="34">FORD</text>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="1.3" opacity=".9">
+    <path d="M74 196h230m-168-58 92 128M445 134h118m-58 0v155M700 136h185m-92-25v178M1010 190h150m-75-58v150M1242 152h170m-85-45v190M70 438h240m-125-58v130M75 642h210m-108-80v128M1240 450h230m-115-58v130M1250 642h190m-95-78v122M80 838h135m-95-58 78 105M322 828h122m-62-62v118M552 828h112m-56-62v120M782 828h112m-56-60v120M1030 828h112m-56-66v120M1260 828h154m-80-62v124"/>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024">
+  <rect width="1536" height="1024" fill="#f7f8f7"/>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#0b0d0e;font-weight:700}
+    .small{font-size:9px;font-weight:600}.label{font-size:13px}.title{font-size:27px}.sub{font-size:17px}.box{fill:none;stroke:#111;stroke-width:1.4}.thin{fill:none;stroke:#111;stroke-width:1}.soft{fill:none;stroke:#111;stroke-width:.75;opacity:.68}.tag{fill:#0b0d0e}.tagText{fill:#fff;font-size:16px}
+  </style>
+  <text x="14" y="32" class="title">PORSCHE 911 (992) CARRERA 3.0L - 2019-ONWARDS</text>
+  <text x="14" y="56" class="sub">COMPLETE VEHICLE SCHEMATIC</text>
+  <g id="panels">
+    <path class="box" d="M12 62h354v275H12zM376 62h268v275H376zM654 62h296v275H654zM960 62h252v275H960zM1212 62h312v275H1212zM12 337h332v220H12zM12 557h332v166H12zM1128 337h396v220h-396zM1128 557h396v166h-396zM12 723h225v210H12zM237 723h220v210H237zM457 723h216v210H457zM673 723h196v210H673zM869 723h185v210H869zM1054 723h212v210h-212zM1266 723h258v210h-258zM344 337h784v386H344z"/>
+  </g>
+  <g id="heads">
+    <text x="20" y="88" class="label">A  ENGINE ASSEMBLY (3.0L TWIN-TURBO)</text><text x="386" y="88" class="label">B  FUEL SYSTEM</text><text x="664" y="88" class="label">C  INTAKE &amp; EXHAUST SYSTEM</text><text x="970" y="88" class="label">D  TRANSMISSION (PDK 8-SPEED)</text><text x="1222" y="88" class="label">E  FRONT SUSPENSION</text>
+    <text x="20" y="364" class="label">F  COOLING SYSTEM</text><text x="20" y="584" class="label">G  FRONT BRAKE</text><text x="1142" y="364" class="label">H  REAR SUSPENSION</text><text x="1142" y="584" class="label">I  REAR BRAKE</text>
+    <text x="20" y="750" class="label">J  STEERING SYSTEM</text><text x="248" y="750" class="label">K  ELECTRICAL SYSTEM</text><text x="468" y="750" class="label">L  HVAC SYSTEM</text><text x="684" y="750" class="label">M  AIRBAG SYSTEM</text><text x="880" y="750" class="label">N  FUEL &amp; BRAKE LINES</text><text x="1065" y="750" class="label">O  EXHAUST SYSTEM</text><text x="1278" y="750" class="label">P  BODY &amp; EXTERIOR</text>
+  </g>
+  <g id="car" transform="translate(363 360)">
+    <path class="thin" d="M30 230c40-105 154-170 328-196 154-22 297-4 426 56 59 28 94 70 92 113-2 54-59 91-159 107H198c-83-5-139-32-168-80z"/>
+    <path class="thin" d="M128 206c62-61 148-98 258-110 111-12 224 3 337 45 35 13 64 35 88 65"/>
+    <path class="thin" d="M276 97c28-58 104-87 228-86 99 1 174 35 226 102"/>
+    <path class="thin" d="M332 100l38 117M500 22l8 189M702 115l-56 106"/>
+    <ellipse class="thin" cx="230" cy="278" rx="58" ry="58"/><ellipse class="thin" cx="230" cy="278" rx="36" ry="36"/>
+    <ellipse class="thin" cx="742" cy="278" rx="58" ry="58"/><ellipse class="thin" cx="742" cy="278" rx="36" ry="36"/>
+    <path class="soft" d="M96 250h650M168 178l120-24 130 10M552 151l98 4 122 66M386 244l170-8"/>
+    <g transform="translate(112 132) scale(.9)">
+      <path class="thin" d="M0 55c22-44 81-70 142-57 56 11 91 51 78 88-14 41-80 63-141 45C26 116-17 90 0 55z"/>
+      <path class="soft" d="M34 35h138M18 64h190M52 96h122M82 8v116M128 15v101"/>
+    </g>
+    <g class="tag"><rect x="48" y="132" width="20" height="20" rx="2"/><rect x="668" y="22" width="20" height="20" rx="2"/><rect x="238" y="86" width="20" height="20" rx="2"/><rect x="514" y="116" width="20" height="20" rx="2"/><rect x="688" y="236" width="20" height="20" rx="2"/><rect x="94" y="300" width="20" height="20" rx="2"/><rect x="206" y="340" width="20" height="20" rx="2"/><rect x="816" y="232" width="20" height="20" rx="2"/><rect x="782" y="180" width="20" height="20" rx="2"/><rect x="270" y="70" width="20" height="20" rx="2"/><rect x="410" y="76" width="20" height="20" rx="2"/><rect x="548" y="188" width="20" height="20" rx="2"/><rect x="596" y="304" width="20" height="20" rx="2"/><rect x="704" y="318" width="20" height="20" rx="2"/></g>
+    <g><text class="tagText" x="53" y="148">A</text><text class="tagText" x="673" y="38">B</text><text class="tagText" x="243" y="102">C</text><text class="tagText" x="519" y="132">E</text><text class="tagText" x="693" y="252">P</text><text class="tagText" x="99" y="316">F</text><text class="tagText" x="211" y="356">G</text><text class="tagText" x="821" y="248">H</text><text class="tagText" x="787" y="196">I</text><text class="tagText" x="275" y="86">J</text><text class="tagText" x="415" y="92">L</text><text class="tagText" x="553" y="204">N</text><text class="tagText" x="601" y="320">O</text><text class="tagText" x="709" y="334">P</text></g>
+  </g>
+  <g id="parts" class="thin">
+    <g transform="translate(54 112)"><ellipse cx="118" cy="70" rx="92" ry="44"/><path d="M40 70h156M72 30v92M116 22v104M162 32v80"/><path class="soft" d="M20 112h190M70 150h130M36 186h158"/><text x="20" y="214" class="small">101.00</text><text x="205" y="42" class="small">958.100.901.00</text></g>
+    <g transform="translate(426 118)"><rect x="28" y="52" width="124" height="74" rx="18"/><circle cx="62" cy="66" r="14"/><circle cx="120" cy="66" r="14"/><path d="M152 88c38-52 88-58 122-4M170 112c48 26 70 30 112-14"/><text x="34" y="160" class="small">201.30</text></g>
+    <g transform="translate(714 112)"><path d="M12 120h210l38 38M28 80h146l70 38M70 42h80l40 34"/><circle cx="24" cy="120" r="18"/><circle cx="226" cy="158" r="18"/><text x="20" y="194" class="small">300.80</text></g>
+    <g transform="translate(1000 124)"><path d="M0 60l120-38 76 42-16 92-126 24-76-62z"/><path d="M16 78h160M30 124h128M82 30v132"/><text x="16" y="206" class="small">400.20</text></g>
+    <g transform="translate(1260 108)"><path d="M76 0v150M38 34l76 0M28 120l96 0"/><path d="M76 34c42 40 42 58 0 86M76 34c-42 40-42 58 0 86"/><path d="M126 162l-94 48M32 210h160"/><text x="10" y="240" class="small">501.90</text></g>
+    <g transform="translate(54 405)"><rect x="0" y="22" width="92" height="116"/><path d="M12 34h68M12 52h68M12 70h68M12 88h68M12 106h68M12 124h68"/><circle cx="154" cy="72" r="44"/><path d="M154 28v88M110 72h88M122 40l64 64M186 40l-64 64"/><text x="0" y="170" class="small">600.10</text></g>
+    <g transform="translate(44 604)"><circle cx="132" cy="64" r="54"/><circle cx="132" cy="64" r="34"/><rect x="38" y="34" width="44" height="68"/><rect x="206" y="34" width="44" height="68"/><text x="20" y="138" class="small">650.10</text></g>
+    <g transform="translate(1170 392)"><path d="M0 86h220l74 54M40 56l126 18 72 46M96 20l90 58"/><circle cx="250" cy="150" r="48"/><text x="22" y="206" class="small">502.80</text></g>
+    <g transform="translate(1170 604)"><circle cx="140" cy="62" r="50"/><circle cx="140" cy="62" r="30"/><rect x="56" y="35" width="42" height="60"/><rect x="210" y="35" width="42" height="60"/><text x="24" y="138" class="small">651.10</text></g>
+    <g transform="translate(40 790)"><path d="M0 90h184M26 90c24-44 44-44 68 0M94 90c24-44 44-44 68 0"/><text x="28" y="140" class="small">700.50</text></g>
+    <g transform="translate(260 782)"><rect x="0" y="60" width="56" height="48"/><rect x="80" y="44" width="84" height="74"/><circle cx="184" cy="86" r="32"/><text x="0" y="146" class="small">800.10</text></g>
+    <g transform="translate(480 784)"><rect x="0" y="42" width="68" height="92"/><circle cx="130" cy="78" r="42"/><path d="M80 80h100"/><text x="2" y="150" class="small">900.10</text></g>
+    <g transform="translate(700 798)"><rect x="0" y="44" width="62" height="38"/><rect x="98" y="34" width="72" height="54"/><circle cx="74" cy="128" r="28"/><text x="0" y="160" class="small">1000.10</text></g>
+    <g transform="translate(890 792)"><path d="M0 100c38-70 82-74 132-10M24 52c46 8 78 2 112-34M70 20v126"/><text x="0" y="158" class="small">1100.40</text></g>
+    <g transform="translate(1084 798)"><path d="M0 74h172M16 48h140M30 102h110"/><circle cx="30" cy="74" r="18"/><circle cx="142" cy="74" r="18"/><text x="0" y="142" class="small">1200.30</text></g>
+    <g transform="translate(1290 776)"><path d="M0 122c54-84 128-102 216-58v96H48z"/><path d="M24 124h184M116 48v112"/><text x="20" y="192" class="small">1300.80</text></g>
+  </g>
+  <text x="666" y="990" style="font-size:24px;letter-spacing:8px">PORSCHE</text>
+  <text x="1390" y="1006" class="small">DIAGRAM NOT TO SCALE</text>
+</svg>
