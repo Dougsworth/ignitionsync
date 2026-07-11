@@ -543,21 +543,26 @@ function initChat() {
     chipRow = show(row);
   };
 
+  const dots = () => el('msg bot', '<div class="col"><div class="b dots"><i></i><i></i><i></i></div></div>');
   const respond = (text) => {
     busy = true;
-    const typing = show(el('msg bot', '<div class="col"><div class="b dots"><i></i><i></i><i></i></div></div>'));
+    const typing = show(dots());
     at(() => {
       const a = match(text);
       typing.querySelector('.b').outerHTML = '<div class="b">' + a.ans + '</div>';
       body.scrollTop = body.scrollHeight;
-      at(() => {
-        if (a.verdict) {
+      const finish = () => { busy = false; at(() => { asked += 1; showChips(a.verdict ? 2 : 3); }, 500); };
+      if (a.verdict) {
+        // Keep the generating indicator up while the verdict is still coming.
+        const typing2 = show(dots());
+        at(() => {
+          typing2.remove();
           show(el('vcard', '<span class="vt">Verdict</span><div class="vc">' + a.verdict + '</div><div class="vp">' + a.meta + '</div>'));
-        }
-        busy = false;
-        // Keep the conversation going, gently.
-        at(() => { asked += 1; showChips(a.verdict ? 2 : 3); }, 500);
-      }, a.verdict ? 950 : 300);
+          finish();
+        }, 1050);
+      } else {
+        at(finish, 300);
+      }
     }, 1250);
   };
 
