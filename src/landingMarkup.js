@@ -186,7 +186,7 @@ export const landingMarkup = `
 <div class="eyebrow reveal" style="margin-bottom:22px">Early access</div>
 <h2 class="reveal">An expert in every<br/>passenger seat.</h2>
 <p class="reveal">Join the waitlist and be first to put IgnitionSync in your car.</p>
-<div class="form reveal"><input aria-label="Email" placeholder="you@email.com" type="email" name="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"/><button type="button" class="mag">Join</button></div>
+<div class="form reveal"><input aria-label="Email" placeholder="you@email.com" type="email" name="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"/><button type="button">Join</button></div>
 </section>
 <footer>
 <div class="logo">IgnitionSync</div>

@@ -381,10 +381,13 @@
   @keyframes pulseA{0%,100%{opacity:.5;transform:translate(-50%,-50%) scale(1)}50%{opacity:.9;transform:translate(-50%,-50%) scale(1.15)}}
   .cta h2{font-family:var(--display);font-size:clamp(42px,6vw,84px);font-weight:500;letter-spacing:-.035em;max-width:1000px;margin:0 auto;line-height:1.0;position:relative}
   .cta p{color:var(--muted);margin:26px auto 38px;max-width:520px;font-size:17px;line-height:1.55;position:relative}
-  .form{display:flex;max-width:520px;margin:0 auto;border:1px solid rgba(255,255,255,.56);border-radius:44px;overflow:hidden;position:relative;background:rgba(255,255,255,.04);backdrop-filter:blur(6px);box-shadow:0 0 32px rgba(255,255,255,.055)}
-  .form input{flex:1;padding:17px 24px;background:transparent;border:none;color:#fff;font-family:inherit;font-size:15px}
+  .form{display:flex;align-items:center;gap:6px;max-width:520px;margin:0 auto;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:6px 6px 6px 6px;position:relative;background:rgba(255,255,255,.04);backdrop-filter:blur(6px);box-shadow:0 0 32px rgba(255,255,255,.055)}
+  .form input{flex:1;min-width:0;padding:14px 18px;background:transparent;border:none;color:#fff;font-family:inherit;font-size:15px}
   .form input:focus{outline:none}
-  .form button{background:#fff;color:#000;border:none;padding:0 30px;font-weight:800;letter-spacing:.5px;cursor:pointer;font-family:inherit}
+  .form input::placeholder{color:var(--dim)}
+  .form button{flex:none;background:#fff;color:#000;border:none;border-radius:999px;padding:14px 30px;font-weight:700;letter-spacing:.4px;cursor:pointer;font-family:inherit;transition:transform .15s cubic-bezier(.2,.8,.2,1),filter .15s}
+  .form button:hover{filter:brightness(.93);transform:scale(1.03)}
+  .form button:active{transform:scale(.97)}
 
   footer{padding:46px 6vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
   footer .fl{display:flex;gap:26px;color:var(--muted);font-size:13px;font-weight:600}
@@ -552,9 +555,9 @@
     .schem-grid button{padding:8px;font-size:11px}
 
     /* Waitlist form: stack input above the button */
-    .cta .form{flex-direction:column;border-radius:18px;gap:2px;padding:6px}
+    .cta .form{flex-direction:column;align-items:stretch;border-radius:20px;gap:6px;padding:6px}
     .form input{text-align:center;padding:15px 18px}
-    .form button{padding:15px;border-radius:14px}
+    .form button{width:100%;padding:15px;border-radius:14px}
 
     /* Footer: center everything */
     footer{justify-content:center;text-align:center}
