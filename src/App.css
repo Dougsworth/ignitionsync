@@ -67,7 +67,9 @@
   .carx-frame{position:relative;width:min(1280px,100%);aspect-ratio:1560/470}
   .carx-img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;will-change:opacity;
     filter:drop-shadow(0 0 26px rgba(150,190,215,.18));-webkit-user-select:none;user-select:none}
-  .carx-scan{position:absolute;top:2%;bottom:2%;width:2px;left:calc(var(--rev) * 1%);
+  /* Cutaway reveals from the left, clipped exactly to the scan line as it sweeps */
+  .carx-img[data-stage="1"]{clip-path:inset(0 calc((100 - var(--rev)) * 1%) 0 0)}
+  .carx-scan{position:absolute;top:2%;bottom:2%;width:2px;left:calc(var(--rev) * 1%);transform:translateX(-1px);
     background:linear-gradient(180deg,transparent,rgba(214,236,248,.9),transparent);
     box-shadow:0 0 22px 4px rgba(150,200,230,.4);opacity:0;transition:opacity .35s}
   .carx.scanning .carx-scan{opacity:1}
@@ -301,9 +303,19 @@
   .ci-field.typing{color:#fff}
   .ci-field:focus{outline:none}
   @keyframes blink2{50%{opacity:0}}
-  .ci-send{width:34px;height:34px;flex:none;display:flex;align-items:center;justify-content:center;border:none;border-radius:50%;background:var(--accent);color:#0a0c0f;font-size:13px;cursor:pointer;transition:transform .15s,filter .15s}
-  .ci-send:hover{filter:brightness(1.08);transform:scale(1.06)}
-  .ci-send:active{transform:scale(.94)}
+  /* Send button: warm bronze, a soft breathing halo, and a cute arrow nudge */
+  .ci-send{position:relative;width:36px;height:36px;flex:none;display:flex;align-items:center;justify-content:center;border:none;border-radius:50%;
+    color:#241606;font-size:13px;cursor:pointer;
+    background:radial-gradient(120% 120% at 32% 26%,#ecd4a8,#d29a58 58%,#bd8244);
+    box-shadow:0 4px 14px rgba(189,130,68,.42),inset 0 1px 1.5px rgba(255,255,255,.55);
+    transition:transform .18s cubic-bezier(.2,.85,.25,1),box-shadow .2s,filter .2s;
+    animation:send-halo 2.8s ease-in-out infinite}
+  .ci-arrow{display:inline-flex;line-height:0;animation:send-rev 3.6s ease-in-out infinite}
+  @keyframes send-halo{0%,100%{box-shadow:0 4px 14px rgba(189,130,68,.42),0 0 0 0 rgba(210,154,88,.5),inset 0 1px 1.5px rgba(255,255,255,.55)}55%{box-shadow:0 5px 16px rgba(189,130,68,.5),0 0 0 7px rgba(210,154,88,0),inset 0 1px 1.5px rgba(255,255,255,.55)}}
+  @keyframes send-rev{0%,84%,100%{transform:scale(1)}90%{transform:scale(1.14)}95%{transform:scale(1)}}
+  .ci-send:hover{filter:brightness(1.06);transform:scale(1.08)}
+  .ci-send:hover .ci-arrow{transform:scale(1.12)}
+  .ci-send:active{transform:scale(.93)}
   /* Friendly tappable quick-replies */
   .chips-row{display:flex;flex-wrap:wrap;gap:7px;align-self:flex-start;max-width:100%;margin-top:2px;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s}
   .chips-row.in{opacity:1;transform:none}

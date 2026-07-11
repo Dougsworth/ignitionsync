@@ -313,18 +313,28 @@ function initCarXray() {
     const drive = Math.min(Math.max(p, 0), 0.82) / 0.82;
     const pos = drive * last;
 
-    frames.forEach((img, i) => {
-      const d = Math.abs(i - pos);
-      // Each stage holds, then hands over in a short snap: a long linear
-      // cross-fade leaves two cars ghosted on top of each other for most of
-      // the scroll, which reads as a smeared double exposure.
-      const t = Math.max(0, Math.min(1, (1 - d - 0.28) / 0.44));
-      const weight = t * t * (3 - 2 * t);
-      img.style.opacity = weight.toFixed(3);
-    });
+    if (frames.length === 2) {
+      // X-ray wipe: the exterior shell holds while the cutaway is revealed from
+      // the left, clipped to the scan line via --rev — so the line and the
+      // reveal travel across the car together.
+      frames[0].style.opacity = '1';
+      frames[1].style.opacity = '1';
+    } else {
+      frames.forEach((img, i) => {
+        const d = Math.abs(i - pos);
+        // Each stage holds, then hands over in a short snap: a long linear
+        // cross-fade leaves two cars ghosted on top of each other for most of
+        // the scroll, which reads as a smeared double exposure.
+        const t = Math.max(0, Math.min(1, (1 - d - 0.28) / 0.44));
+        const weight = t * t * (3 - 2 * t);
+        img.style.opacity = weight.toFixed(3);
+      });
+    }
     stage.style.setProperty('--rev', (drive * 100).toFixed(2));
-    // The scan line only shows mid-transition, not when a stage has settled.
-    const between = Math.abs(pos - Math.round(pos)) > 0.06;
+    // Show the scan beam while the reveal is in motion.
+    const between = frames.length === 2
+      ? (drive > 0.02 && drive < 0.985)
+      : (Math.abs(pos - Math.round(pos)) > 0.06);
     stage.classList.toggle('scanning', between);
     pins.forEach((pin) => pin.el.classList.toggle('on', p >= pin.at));
   };

@@ -96,7 +96,7 @@ export const landingMarkup = `
 <div class="phone-status"><span>9:41</span><span class="phone-sig"><i></i><i></i><i></i><b></b></span></div>
 <div class="chat-bar"><b>IgnitionSync</b><span class="chat-live">live</span></div>
 <div class="chat-body" id="chat-body"></div>
-<form class="ci" id="ci-form"><input class="ci-field" id="ci-input" type="text" autocomplete="off" placeholder="Describe what's wrong…" aria-label="Describe what's wrong"/><button class="ci-send" id="ci-send" type="submit" aria-label="Send">➤</button></form>
+<form class="ci" id="ci-form"><input class="ci-field" id="ci-input" type="text" autocomplete="off" placeholder="Describe what's wrong…" aria-label="Describe what's wrong"/><button class="ci-send" id="ci-send" type="submit" aria-label="Send"><span class="ci-arrow"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M7,4V6H10V8H7L5,10V13H3V10H1V18H3V15H5V18H8L10,20H16V17H18V20H22V16H20V14H22V10H20V8H22V4H16V7H14L12,5H8V4H7M5,12A1,1 0 0,1 6,13A1,1 0 0,1 5,14A1,1 0 0,1 4,13A1,1 0 0,1 5,12Z"/></svg></span></button></form>
 </div>
 </div>
 </div>
@@ -186,7 +186,7 @@ export const landingMarkup = `
 <div class="eyebrow reveal" style="margin-bottom:22px">Early access</div>
 <h2 class="reveal">An expert in every<br/>passenger seat.</h2>
 <p class="reveal">Join the waitlist and be first to put IgnitionSync in your car.</p>
-<div class="form reveal"><input aria-label="Email" placeholder="you@email.com" type="email"/><button class="mag">Join</button></div>
+<div class="form reveal"><input aria-label="Email" placeholder="you@email.com" type="email" name="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"/><button type="button" class="mag">Join</button></div>
 </section>
 <footer>
 <div class="logo">IgnitionSync</div>
