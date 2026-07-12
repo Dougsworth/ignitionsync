@@ -166,17 +166,27 @@ export const landingMarkup = `
 </section>
 <section id="benefits">
 <div class="wrap">
-<div class="sh reveal"><h2>Fewer surprises. Lower bills.</h2><span class="idx">Why it matters</span></div>
+<div class="sh reveal"><h2>Straight answers you can trust.</h2><span class="idx">Why IgnitionSync</span></div>
 <div class="bgrid">
-<div class="brow reveal"><div class="bnum"><span class="count" data-to="94">0</span><small>%</small></div><h4>Confident answers</h4><p>A clear, ranked verdict, not a one-line guess.</p></div>
-<div class="brow reveal"><div class="bnum"><span class="count" data-to="40">0</span><small>%</small></div><h4>Lower repair costs</h4><p>Cut wasted parts and repeat diagnostic work.</p></div>
-<div class="brow reveal"><div class="bnum"><span class="count" data-to="6">0</span><small>km</small></div><h4>To a trusted fix</h4><p>Matched parts and rated shops nearby.</p></div>
+<div class="brow reveal"><div class="bnum">01</div><h4>Your car's own data</h4><p>We read the live signals and codes from your actual vehicle, never a generic template.</p></div>
+<div class="brow reveal"><div class="bnum">02</div><h4>No dealership markup</h4><p>Independent by design. You're matched to fairly priced, well rated shops nearby.</p></div>
+<div class="brow reveal"><div class="bnum">03</div><h4>Plain language, always</h4><p>The cause, the cost and the fix, in words you understand, the moment you ask.</p></div>
 </div>
 <div class="bstats reveal">
-<div class="bstat"><div class="bsn"><span class="count" data-to="24">0</span><small>/7</small></div><span class="bsl">Always watching over your car</span></div>
-<div class="bstat"><div class="bsn"><span class="count" data-to="50">0</span><small>+</small></div><span class="bsl">Vehicle systems tracked live</span></div>
-<div class="bstat"><div class="bsn"><small class="bsn-pre">~</small><span class="count" data-to="90">0</span><small>s</small></div><span class="bsl">Symptom to verdict</span></div>
-<div class="bstat"><div class="bsn"><span class="count" data-to="12">0</span><small>k+</small></div><span class="bsl">Fault patterns reasoned over</span></div>
+<div class="bstat"><b class="btl">Private by default</b><span class="bsl">Your vehicle data stays yours.</span></div>
+<div class="bstat"><b class="btl">Independent</b><span class="bsl">No dealership or parts-brand ties.</span></div>
+<div class="bstat"><b class="btl">Clear pricing</b><span class="bsl">Fair-cost estimates before you commit.</span></div>
+<div class="bstat"><b class="btl">Always on</b><span class="bsl">Watching over your car around the clock.</span></div>
+</div>
+</div>
+</section>
+<section id="mission">
+<div class="wrap">
+<div class="mission-inner reveal">
+<span class="mission-eye">Why we built it</span>
+<h2>Car trouble shouldn't mean guesswork, jargon, or a bill you can't question.</h2>
+<p>Most drivers meet a warning light with no real way to know what's wrong, what it should cost, or whether they're being told the truth. IgnitionSync reads your car's own data, reasons like a seasoned mechanic, and hands you a straight answer you can act on. No dealership markup. No mystery. Just the cause, the cost and the fix.</p>
+<span class="mission-sig">The IgnitionSync team</span>
 </div>
 </div>
 </section>
